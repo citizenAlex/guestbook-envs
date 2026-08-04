@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" content="make charset equal UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>guestbook form</title>
+  <link rel="stylesheet" href="css/styles.css" type="text/css">
+</head>
+<body>
+  <header>
+      <h1>guestbook form</h1>
+  </header>
+  <main>
+    <section role="section">
+        <form action="cgi-bin/guest.py" method="post" class="guestbook">
+            <label for="name">Name (given/chosen/user: true or not, however you like)<br></label>
+            <input type="text" id="name" name="name" required><br>
+            <label for="site">Site (website, gemini capsule, gopher hole, if you'd like to share)<br></label>
+            <input type="site" id="site" name="site"><br>
+            <label for="comment">Comment<br></label>
+            <input type="text" id="comment" name="comment" required><br>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+    <section role="section">
+        <p><a href="index.html" title="home">take me home</a></p>
+    </section>
+  </main>
+  <footer>
+    <p>Built with ❤️ using HTML & CSS.</p>
+  </footer>
+</body>
+</html>
